@@ -1,0 +1,26 @@
+{
+  "name": "emr-drill-data-generator",
+  "version": "1.0.0",
+  "description": "病历演练数据生成器",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "jest",
+    "report": "node dist/report_cli.js",
+    "generate": "python src/main.py",
+    "generate:report": "python src/main.py --report && npm run report"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.0",
+    "ts-jest": "^29.1.0"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3"
+  }
+}
